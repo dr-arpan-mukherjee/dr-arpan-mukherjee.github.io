@@ -12,8 +12,8 @@
 
   <style>
     :root {
-      /* Deep Olive Background Theme */
-      --bg-color: linear-gradient(135deg, #3a4432 0%, #20261b 100%);
+      /* Rich Olive Background Theme */
+      --bg-color: linear-gradient(135deg, #556338 0%, #3b4626 100%);
       --card-bg: #ffffff;
       --text-main: #0f172a;
       --text-muted: #475569;
@@ -44,7 +44,7 @@
 
       /* Shadows & Radii */
       --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05);
-      --shadow-lg: 0 10px 30px -4px rgba(0, 0, 0, 0.28);
+      --shadow-lg: 0 10px 30px -4px rgba(0, 0, 0, 0.25);
       --radius-lg: 14px;
       --radius-md: 8px;
 
@@ -246,6 +246,31 @@
       color: var(--primary);
       background: var(--primary-light);
       padding-left: 16px;
+    }
+
+    /* --- COUNTRY VISITOR MODULE (SIDEBAR) --- */
+    .visitor-module {
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+    }
+
+    .visitor-title {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--sidebar-muted);
+      margin-bottom: 10px;
+    }
+
+    .visitor-module img {
+      max-width: 100%;
+      height: auto;
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--border);
     }
 
     .sidebar::-webkit-scrollbar { width: 4px; }
@@ -525,28 +550,16 @@
     footer {
       text-align: center;
       padding: 16px 0 8px;
-      color: #cbd5c2;
+      color: #e2e8d5;
       font-size: 0.84rem;
     }
 
     footer a {
-      color: #d8e2d0;
+      color: #f0f4e8;
     }
 
     footer a:hover {
       text-decoration: underline;
-    }
-
-    .footer-visitor {
-      margin-top: 12px;
-      display: flex;
-      justify-content: center;
-    }
-
-    .footer-visitor img {
-      border-radius: var(--radius-md);
-      opacity: 0.92;
-      box-shadow: var(--shadow-sm);
     }
 
     @media (max-width: 1024px) {
@@ -641,6 +654,12 @@
         <a href="#education" class="nav-link">Education</a>
         <a href="#teaching" class="nav-link">Teaching &amp; Service</a>
       </nav>
+
+      <div class="visitor-module">
+        <div class="visitor-title">Country-wise Visitors</div>
+        <!-- To start from 0, generate a new counter at https://flagcounter.com and replace 8Nf9 with your new ID -->
+        <img src="https://s11.flagcounter.com/count2/8Nf9/bg_FFFFFF/txt_0F172A/border_E2E8F0/columns_2/maxflags_10/viewers_0/labels_1/pageviews_1/flags_0/percent_0/" alt="Country-wise Visitors Counter" border="0">
+      </div>
     </aside>
 
     <main class="content-area">
@@ -862,9 +881,6 @@
 
       <footer>
         <p>Last updated: <span id="last-updated"></span> &nbsp;•&nbsp; <a href="#top">Back to top</a></p>
-        <div class="footer-visitor">
-          <img src="https://s11.flagcounter.com/count2/8Nf9/bg_FFFFFF/txt_0F172A/border_E2E8F0/columns_2/maxflags_10/viewers_0/labels_1/pageviews_1/flags_0/percent_0/" alt="Country-wise Visitors Counter" border="0">
-        </div>
       </footer>
 
     </main>
