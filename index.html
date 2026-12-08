@@ -4,54 +4,52 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Dr. Arpan Mukherjee — Academic Profile</title>
-  <meta name="description" content="Personal academic homepage of Dr. Arpan Mukherjee" />
-  
+  <meta name="description" content="Personal academic homepage of Dr. Arpan Mukherjee, Lecturer (Tenure-Track Assistant Professor) in Applied Mathematics at Shenzhen MSU-BIT University." />
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  
+
   <style>
     :root {
       /* Deep Olive Background Theme */
-      --bg-color: linear-gradient(135deg, #3a4432 0%, #20261b 100%); 
+      --bg-color: linear-gradient(135deg, #3a4432 0%, #20261b 100%);
       --card-bg: #ffffff;
-      --text-main: #0f172a; 
+      --text-main: #0f172a;
       --text-muted: #475569;
-      
+
       /* Harmonized Moss & Olive Accents */
-      --primary: #2d6a4f; /* Sophisticated deep moss green */
+      --primary: #2d6a4f;
       --primary-hover: #1b4332;
-      --primary-light: #e8f5e9;
-      --accent: #52b788; /* Fresh accent green */
-      
-      /* Custom Colors for Institutes & Mentors */
-      --institute-color: #0ea5e9; /* Vibrant Light Blue for Institutions */
-      --mentor-color: #2563eb; /* Classic Blue for Mentors/Supervisors */
-      --journal-color: #2563eb; /* Royal blue for journal names */
-      --tab-blue: #2563eb; /* Blue for DOI/arXiv links */
-      --tab-blue-bg: #eff6ff; 
-      --tab-blue-border: #bfdbfe; 
-      
-      --border: #e2e8f0; /* Crisp subtle borders */
-      
-      /* Sidebar Light Theme Match */
+      --primary-light: #edf7f1;
+      --accent: #52b788;
+
+      /* Unified Academic Link & Institution Colors */
+      --institute-color: #1e293b;
+      --link-blue: #1d4ed8;
+      --link-blue-hover: #1e40af;
+      --tab-blue-bg: #eff6ff;
+      --tab-blue-border: #bfdbfe;
+
+      --border: #e2e8f0;
+
+      /* Sidebar */
       --sidebar-bg: #ffffff;
       --sidebar-text: #0f172a;
       --sidebar-muted: #64748b;
-      
+
       /* Typography */
       --font-serif: 'Playfair Display', Georgia, serif;
       --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
-      
-      /* Shadows & Radii for crisp, clean layer layout */
-      --shadow-sm: 0 1px 3px rgba(0,0,0,0.05);
-      --shadow-md: 0 4px 20px -2px rgba(0, 0, 0, 0.2);
-      --shadow-lg: 0 10px 30px -4px rgba(0, 0, 0, 0.3);
+
+      /* Shadows & Radii */
+      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05);
+      --shadow-lg: 0 10px 30px -4px rgba(0, 0, 0, 0.28);
       --radius-lg: 14px;
       --radius-md: 8px;
-      
+
       /* Layout */
-      --sidebar-width: 320px;
+      --sidebar-width: 310px;
     }
 
     * {
@@ -70,7 +68,7 @@
       color: var(--text-main);
       font-family: var(--font-sans);
       font-size: 14px;
-      line-height: 1.5;
+      line-height: 1.55;
       -webkit-font-smoothing: antialiased;
       min-height: 100vh;
     }
@@ -85,6 +83,17 @@
       color: var(--primary-hover);
     }
 
+    .icon {
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
     /* --- ASYMMETRIC SPLIT LAYOUT --- */
     .layout-wrapper {
       display: flex;
@@ -95,7 +104,7 @@
       align-items: flex-start;
     }
 
-    /* --- STICKY SIDEBAR (CLEAN BRIGHT RESUME STYLE) --- */
+    /* --- STICKY SIDEBAR --- */
     .sidebar {
       width: var(--sidebar-width);
       flex-shrink: 0;
@@ -104,7 +113,7 @@
       background: var(--sidebar-bg);
       color: var(--sidebar-text);
       border-radius: var(--radius-lg);
-      padding: 32px 24px;
+      padding: 24px 22px;
       text-align: center;
       box-shadow: var(--shadow-lg);
       border: 1px solid var(--border);
@@ -113,10 +122,10 @@
     }
 
     .profile-avatar {
-      width: 85px;
-      height: 85px;
+      width: 86px;
+      height: 86px;
       border-radius: 50%;
-      object-fit: cover; /* Keeps the image from stretching or looking squished */
+      object-fit: cover;
       display: block;
       margin: 0 auto 12px;
       box-shadow: var(--shadow-sm);
@@ -125,7 +134,7 @@
 
     .sidebar-title {
       font-family: var(--font-serif);
-      font-size: 1.6rem;
+      font-size: 1.55rem;
       font-weight: 700;
       color: var(--sidebar-text);
       margin-bottom: 4px;
@@ -134,71 +143,69 @@
     }
 
     .sidebar-subtitle {
-      font-size: 0.9rem;
-      color: var(--sidebar-muted);
-      font-weight: 600;
-      margin-bottom: 12px;
+      font-size: 0.85rem;
+      color: var(--primary);
+      font-weight: 700;
+      margin-bottom: 10px;
     }
 
     .sidebar-institution {
       font-size: 0.8rem;
       color: var(--text-muted);
-      margin: 0 auto 20px;
-      line-height: 1.4;
+      margin: 0 auto 16px;
+      line-height: 1.45;
     }
-    
+
     .sidebar-institution a {
       color: var(--institute-color);
-      font-weight: 700;
-      border-bottom: 1px dotted var(--border);
+      font-weight: 600;
+      border-bottom: 1px dotted #cbd5e1;
     }
-    
+
     .sidebar-institution a:hover {
-      color: var(--primary-hover);
-      border-bottom-color: var(--primary-hover);
+      color: var(--primary);
+      border-bottom-color: var(--primary);
     }
 
     .institution-subtext {
       display: block;
       margin-top: 6px;
-      font-size: 0.75rem;
+      font-size: 0.74rem;
       color: var(--sidebar-muted);
       font-style: italic;
     }
 
-    /* Target specific institute names applied generally */
     .institute-name {
-      color: var(--institute-color) !important;
-      font-weight: 700;
+      color: var(--institute-color);
+      font-weight: 600;
     }
 
-    /* Target specific mentor links */
     .mentor-link {
-      color: var(--mentor-color) !important;
-      font-weight: 700;
+      color: var(--link-blue);
+      font-weight: 600;
       text-decoration: none;
       transition: color 0.2s ease;
     }
-    
+
     .mentor-link:hover {
       text-decoration: underline;
-      color: var(--primary-hover) !important;
+      color: var(--link-blue-hover);
     }
 
     .action-col {
       display: flex;
       flex-direction: column;
-      gap: 8px;
-      margin-bottom: 24px;
+      gap: 7px;
+      margin-bottom: 18px;
     }
 
     .badge {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 6px;
+      gap: 8px;
       background: #f8fafc;
-      padding: 8px 12px;
+      padding: 7px 12px;
       border-radius: 8px;
       font-size: 0.8rem;
       font-weight: 600;
@@ -211,7 +218,7 @@
     .badge:hover {
       background: var(--primary-light);
       color: var(--primary);
-      border-color: rgba(45, 106, 79, 0.2);
+      border-color: rgba(45, 106, 79, 0.25);
       transform: translateY(-1px);
     }
 
@@ -221,16 +228,16 @@
       gap: 2px;
       text-align: left;
       border-top: 1px solid var(--border);
-      padding-top: 12px;
+      padding-top: 10px;
     }
 
     .nav-link {
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 600;
       color: var(--text-muted);
       text-transform: uppercase;
       letter-spacing: 0.05em;
-      padding: 8px 12px;
+      padding: 7px 12px;
       border-radius: 6px;
       transition: all 0.2s;
     }
@@ -241,33 +248,8 @@
       padding-left: 16px;
     }
 
-    /* --- COUNTRY VISITOR MODULE --- */
-    .visitor-module {
-      margin-top: 24px;
-      padding-top: 20px;
-      border-top: 1px solid var(--border);
-      text-align: center;
-    }
-
-    .visitor-title {
-      font-size: 0.75rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--sidebar-muted);
-      margin-bottom: 12px;
-    }
-
-    .visitor-module img {
-      max-width: 100%;
-      height: auto;
-      border-radius: var(--radius-md);
-      box-shadow: var(--shadow-sm);
-      border: 1px solid var(--border);
-    }
-
-    .sidebar::-webkit-scrollbar { width: 0px; }
-    .sidebar { scrollbar-width: none; }
+    .sidebar::-webkit-scrollbar { width: 4px; }
+    .sidebar::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
 
     /* --- MAIN CONTENT AREA --- */
     .content-area {
@@ -281,7 +263,7 @@
     .card {
       background: var(--card-bg);
       border-radius: var(--radius-lg);
-      padding: 28px 32px;
+      padding: 26px 32px;
       box-shadow: var(--shadow-lg);
       border: 1px solid var(--border);
     }
@@ -290,7 +272,7 @@
       font-family: var(--font-serif);
       font-size: 1.4rem;
       color: var(--text-main);
-      margin-bottom: 20px;
+      margin-bottom: 18px;
       position: relative;
       padding-bottom: 8px;
     }
@@ -306,12 +288,50 @@
       border-radius: 2px;
     }
 
+    /* --- ABOUT & RESEARCH INTEREST PILLS --- */
+    .about-text {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      line-height: 1.65;
+      margin-bottom: 16px;
+    }
+
+    .about-text strong {
+      color: var(--text-main);
+      font-weight: 600;
+    }
+
+    .interest-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--sidebar-muted);
+      margin-bottom: 8px;
+    }
+
+    .interest-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .interest-pill {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--primary);
+      background: var(--primary-light);
+      border: 1px solid rgba(45, 106, 79, 0.16);
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+
     /* --- COMPACT FULL PUBLICATION TABLE --- */
     .full-pub-wrapper {
-      margin-bottom: 12px;
+      margin-bottom: 14px;
       border-radius: var(--radius-md);
       overflow: hidden;
-      border: 1px solid #c2f0d5;
+      border: 1px solid #cce7d8;
       box-shadow: var(--shadow-sm);
     }
 
@@ -333,18 +353,18 @@
 
     .fpt-action {
       text-align: right;
-      width: 150px;
+      width: 155px;
     }
 
     .pdf-download-btn {
       display: inline-flex;
       align-items: center;
-      gap: 5px;
+      gap: 6px;
       background: var(--primary);
       color: #fff;
       padding: 6px 12px;
       border-radius: 6px;
-      font-size: 0.75rem;
+      font-size: 0.76rem;
       font-weight: 700;
       transition: background 0.2s;
       text-decoration: none;
@@ -364,7 +384,7 @@
 
     .timeline-item {
       display: grid;
-      grid-template-columns: 135px 1fr;
+      grid-template-columns: 138px 1fr;
       gap: 16px;
       align-items: baseline;
     }
@@ -378,7 +398,7 @@
       border-radius: 6px;
       display: inline-block;
       text-align: center;
-      border: 1px solid rgba(45, 106, 79, 0.08);
+      border: 1px solid rgba(45, 106, 79, 0.1);
       white-space: nowrap;
     }
 
@@ -390,7 +410,7 @@
     }
 
     .item-subtitle {
-      font-size: 0.85rem;
+      font-size: 0.86rem;
       color: var(--text-muted);
       font-weight: 500;
       margin-bottom: 4px;
@@ -400,17 +420,18 @@
     .item-desc {
       font-size: 0.85rem;
       color: var(--text-muted);
+      line-height: 1.5;
     }
 
     /* --- CONDENSED PUBLICATIONS AREA --- */
     .pub-list {
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: 10px;
     }
 
     .pub-item {
-      padding: 10px 14px;
+      padding: 11px 15px;
       border-radius: var(--radius-md);
       background: #f8fafc;
       border-left: 3px solid var(--primary);
@@ -418,12 +439,22 @@
       border-right: 1px solid var(--border);
       border-bottom: 1px solid var(--border);
       transition: all 0.2s ease;
-      font-size: 0.85rem;
+      font-size: 0.86rem;
+      line-height: 1.55;
     }
 
     .pub-item:hover {
       background: #f1f5f9;
       border-left-color: var(--accent);
+    }
+
+    .pub-authors {
+      color: var(--text-muted);
+    }
+
+    .pub-authors strong {
+      color: var(--text-main);
+      font-weight: 700;
     }
 
     .pub-title {
@@ -432,43 +463,38 @@
       display: inline;
     }
 
-    .pub-authors {
-      font-weight: 700;
-      color: var(--text-main);
-    }
-
     .pub-journal {
       font-style: italic;
-      color: var(--journal-color); 
+      color: var(--primary);
       font-weight: 700;
     }
 
     .pub-links {
       display: inline-flex;
-      gap: 4px;
+      gap: 5px;
       margin-left: 6px;
       vertical-align: baseline;
     }
 
     .pub-link {
-      font-size: 0.65rem;
+      font-size: 0.66rem;
       font-weight: 700;
       text-transform: uppercase;
-      padding: 2px 6px;
+      padding: 2px 7px;
       background: var(--tab-blue-bg);
-      color: var(--tab-blue);
+      color: var(--link-blue);
       border: 1px solid var(--tab-blue-border);
       border-radius: 4px;
       letter-spacing: 0.05em;
       transition: all 0.2s;
       display: inline-block;
-      line-height: 1;
+      line-height: 1.1;
     }
 
     .pub-link:hover {
-      background: var(--tab-blue);
+      background: var(--link-blue);
       color: #fff;
-      border-color: var(--tab-blue);
+      border-color: var(--link-blue);
     }
 
     .bullet-list {
@@ -479,7 +505,12 @@
       position: relative;
       padding-left: 20px;
       margin-bottom: 8px;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .bullet-list li strong {
+      color: var(--text-main);
     }
 
     .bullet-list li::before {
@@ -494,16 +525,28 @@
     footer {
       text-align: center;
       padding: 16px 0 8px;
-      color: #cbd5c2; 
-      font-size: 0.85rem;
+      color: #cbd5c2;
+      font-size: 0.84rem;
     }
 
     footer a {
-      color: #a3b19b;
+      color: #d8e2d0;
     }
-    
+
     footer a:hover {
       text-decoration: underline;
+    }
+
+    .footer-visitor {
+      margin-top: 12px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .footer-visitor img {
+      border-radius: var(--radius-md);
+      opacity: 0.92;
+      box-shadow: var(--shadow-sm);
     }
 
     @media (max-width: 1024px) {
@@ -542,7 +585,7 @@
         width: fit-content;
       }
       .card {
-        padding: 24px 20px;
+        padding: 22px 20px;
       }
       .full-pub-table td {
         display: block;
@@ -559,49 +602,63 @@
 <body>
 
   <div class="layout-wrapper">
-    
+
     <aside class="sidebar" id="top">
       <img src="im.jpg" alt="Dr. Arpan Mukherjee" class="profile-avatar" />
       <h1 class="sidebar-title">Dr. Arpan Mukherjee</h1>
-      <div class="sidebar-subtitle">Lecturer (Tenure-Track)</div>
-      
+      <div class="sidebar-subtitle">Lecturer (Tenure-Track Assistant Professor)</div>
+
       <div class="sidebar-institution">
-        <a href="https://smbu.edu.cn/info/1109/2513.htm" target="_blank" class="institute-name">MSU-BIT SMBU Joint Research Center of Applied Mathematics</a><br>
-        <a href="https://smbu.edu.cn" target="_blank" class="institute-name">Shenzhen MSU-BIT University</a>
-        <p class="institution-subtext">(A joint institution founded by <span class="institute-name">Lomonosov Moscow State University</span>, Russia &amp; <span class="institute-name">Beijing Institute of Technology</span>, China)</p>
+        <a href="https://smbu.edu.cn/info/1109/2513.htm" target="_blank" rel="noopener noreferrer">MSU-BIT-SMBU Joint Research Center of Applied Mathematics</a><br>
+        <a href="https://smbu.edu.cn" target="_blank" rel="noopener noreferrer">Shenzhen MSU-BIT University</a>
+        <span class="institution-subtext">(A joint institution founded by Lomonosov Moscow State University, Russia &amp; Beijing Institute of Technology, China)</span>
       </div>
-      
+
       <div class="action-col">
         <a href="mailto:arpan.mukherjee@smbu.edu.cn" class="badge">
-          ✉️ arpan.mukherjee@smbu.edu.cn
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          arpan.mukherjee@smbu.edu.cn
         </a>
-        <a href="CV_G.pdf" class="badge">
-          📄 Download CV
+        <a href="CV_G.pdf" target="_blank" rel="noopener noreferrer" class="badge">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          Download CV
         </a>
-        <a href="https://scholar.google.com/citations?user=EcAIWJ4AAAAJ&hl=en" target="_blank" class="badge">
-          🎓 Google Scholar
+        <a href="https://scholar.google.com/citations?user=EcAIWJ4AAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="badge">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          Google Scholar
         </a>
-        <a href="https://orcid.org/0000-0003-0472-9758" target="_blank" class="badge">
-          🆔 ORCID
+        <a href="https://orcid.org/0000-0003-0472-9758" target="_blank" rel="noopener noreferrer" class="badge">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+          ORCID
         </a>
       </div>
 
       <nav class="nav-menu">
+        <a href="#about" class="nav-link">About</a>
         <a href="#funding" class="nav-link">Funding</a>
         <a href="#publications" class="nav-link">Publications</a>
         <a href="#positions" class="nav-link">Positions</a>
         <a href="#education" class="nav-link">Education</a>
-        <a href="#research" class="nav-link">Research</a>
-        <a href="#teaching" class="nav-link">Teaching</a>
+        <a href="#teaching" class="nav-link">Teaching &amp; Service</a>
       </nav>
-
-      <div class="visitor-module">
-        <div class="visitor-title">Country-wise Visitors</div>
-        <img src="https://s11.flagcounter.com/count2/8Nf9/bg_FFFFFF/txt_0F172A/border_E2E8F0/columns_2/maxflags_10/viewers_0/labels_1/pageviews_1/flags_0/percent_0/" alt="Country-wise Visitors Counter" border="0">
-      </div>
     </aside>
 
     <main class="content-area">
+
+      <section id="about" class="card">
+        <h2 class="section-title">About</h2>
+        <p class="about-text">
+          I am a Lecturer (Tenure-Track Assistant Professor) at the <strong>MSU-BIT-SMBU Joint Research Center of Applied Mathematics</strong>, Shenzhen MSU-BIT University, China. Previously, I was a Scientific Researcher at the <strong>Johann Radon Institute for Computational and Applied Mathematics (RICAM)</strong>, Austrian Academy of Sciences, and earned my Ph.D. in Industrial Mathematics from <strong>Johannes Kepler University Linz</strong>. My research centers on rigorous time-domain asymptotic analysis of partial differential equations, multiscale homogenization, subwavelength wave and heat localization, and optimal control.
+        </p>
+        <div class="interest-label">Research Interests</div>
+        <div class="interest-pills">
+          <span class="interest-pill">Partial Differential Equations</span>
+          <span class="interest-pill">Effective Medium Theories (Homogenization)</span>
+          <span class="interest-pill">Mathematical Modeling</span>
+          <span class="interest-pill">Optimal Control</span>
+          <span class="interest-pill">Wave Propagation</span>
+        </div>
+      </section>
 
       <section id="funding" class="card">
         <h2 class="section-title">Research Funding</h2>
@@ -621,7 +678,7 @@
 
       <section id="publications" class="card">
         <h2 class="section-title">Selected Recent Works</h2>
-        
+
         <div class="full-pub-wrapper">
           <table class="full-pub-table">
             <tr>
@@ -629,8 +686,9 @@
                 <strong>Full Publication List:</strong> A comprehensive record of all published papers, preprints, and academic works.
               </td>
               <td class="fpt-action">
-                <a href="CV_G.pdf" target="_blank" class="pdf-download-btn">
-                  📄 Download PDF
+                <a href="CV_G.pdf" target="_blank" rel="noopener noreferrer" class="pdf-download-btn">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                  Download PDF
                 </a>
               </td>
             </tr>
@@ -638,54 +696,54 @@
         </div>
 
         <div class="pub-list">
-          
+
           <div class="pub-item">
-            <span class="pub-authors">X. Cao, A. Mukherjee, and M. Sini,</span> 
-            <span class="pub-title">"Effective Medium Theory for Heat Generation Using Plasmonics: A Parabolic Transmission Problem Driven by the Maxwell System,"</span> 
-            <span class="pub-journal">Mathematische Annalen</span>, vol. 393, no. 2-3, pp. 3191–3281, 2025.
+            <span class="pub-authors">X. Cao, <strong>A. Mukherjee</strong>, and M. Sini,</span>
+            <span class="pub-title">"Effective Medium Theory for Heat Generation Using Plasmonics: A Parabolic Transmission Problem Driven by the Maxwell System,"</span>
+            <span class="pub-journal">Mathematische Annalen</span>, vol. 393, no. 2–3, pp. 3191–3281, 2025.
             <div class="pub-links">
-              <a href="https://doi.org/10.1007/s00208-025-03300-9" target="_blank" class="pub-link">DOI</a>
-              <a href="https://doi.org/10.48550/arXiv.2411.18091" target="_blank" class="pub-link">arXiv</a>
+              <a href="https://doi.org/10.1007/s00208-025-03300-9" target="_blank" rel="noopener noreferrer" class="pub-link">DOI</a>
+              <a href="https://doi.org/10.48550/arXiv.2411.18091" target="_blank" rel="noopener noreferrer" class="pub-link">arXiv</a>
             </div>
           </div>
 
           <div class="pub-item">
-            <span class="pub-authors">A. Mukherjee and M. Sini,</span> 
-            <span class="pub-title">"Acoustic Cavitation using Resonating Micro-Bubbles. Analysis in the Time-Domain,"</span> 
-            <span class="pub-journal">SIAM Journal on Mathematical Analysis</span>, vol. 55, no. 5, pp. 5575–5516, 2023.
+            <span class="pub-authors"><strong>A. Mukherjee</strong> and M. Sini,</span>
+            <span class="pub-title">"Acoustic Cavitation using Resonating Micro-Bubbles. Analysis in the Time-Domain,"</span>
+            <span class="pub-journal">SIAM Journal on Mathematical Analysis</span>, vol. 55, no. 5, pp. 5575–5616, 2023.
             <div class="pub-links">
-              <a href="https://doi.org/10.1137/22M1533396" target="_blank" class="pub-link">DOI</a>
-              <a href="https://doi.org/10.48550/arXiv.2211.03382" target="_blank" class="pub-link">arXiv</a>
+              <a href="https://doi.org/10.1137/22M1533396" target="_blank" rel="noopener noreferrer" class="pub-link">DOI</a>
+              <a href="https://doi.org/10.48550/arXiv.2211.03382" target="_blank" rel="noopener noreferrer" class="pub-link">arXiv</a>
             </div>
           </div>
 
           <div class="pub-item">
-            <span class="pub-authors">A. Mukherjee and M. Sini,</span> 
-            <span class="pub-title">"Dispersive Effective Metasurface Model for Bubbly Media,"</span> 
+            <span class="pub-authors"><strong>A. Mukherjee</strong> and M. Sini,</span>
+            <span class="pub-title">"Dispersive Effective Metasurface Model for Bubbly Media,"</span>
             <span class="pub-journal">Journal of Differential Equations</span>, vol. 456, no. 113950, 2026.
             <div class="pub-links">
-              <a href="https://doi.org/10.1016/j.jde.2025.113950" target="_blank" class="pub-link">DOI</a>
-              <a href="https://doi.org/10.48550/arXiv.2412.14895" target="_blank" class="pub-link">arXiv</a>
+              <a href="https://doi.org/10.1016/j.jde.2025.113950" target="_blank" rel="noopener noreferrer" class="pub-link">DOI</a>
+              <a href="https://doi.org/10.48550/arXiv.2412.14895" target="_blank" rel="noopener noreferrer" class="pub-link">arXiv</a>
             </div>
           </div>
 
           <div class="pub-item">
-            <span class="pub-authors">A. Mukherjee and M. Sini,</span> 
-            <span class="pub-title">"Dispersive Effective Model in the Time-Domain for Acoustic Waves Propagating in Bubbly Media,"</span> 
+            <span class="pub-authors"><strong>A. Mukherjee</strong> and M. Sini,</span>
+            <span class="pub-title">"Dispersive Effective Model in the Time-Domain for Acoustic Waves Propagating in Bubbly Media,"</span>
             <span class="pub-journal">SIAM Journal on Applied Mathematics</span>, vol. 85, no. 6, pp. 2508–2542, 2025.
             <div class="pub-links">
-              <a href="https://doi.org/10.1137/24M1692150" target="_blank" class="pub-link">DOI</a>
-              <a href="https://doi.org/10.48550/arXiv.2408.01158" target="_blank" class="pub-link">arXiv</a>
+              <a href="https://doi.org/10.1137/24M1692150" target="_blank" rel="noopener noreferrer" class="pub-link">DOI</a>
+              <a href="https://doi.org/10.48550/arXiv.2408.01158" target="_blank" rel="noopener noreferrer" class="pub-link">arXiv</a>
             </div>
           </div>
 
           <div class="pub-item">
-            <span class="pub-authors">A. Mukherjee and M. Sini,</span> 
-            <span class="pub-title">"Heat Generation Using Lorentzian Nanoparticles. The Full Maxwell System,"</span> 
+            <span class="pub-authors"><strong>A. Mukherjee</strong> and M. Sini,</span>
+            <span class="pub-title">"Heat Generation Using Lorentzian Nanoparticles. The Full Maxwell System,"</span>
             <span class="pub-journal">SIAM Journal on Applied Mathematics</span>, vol. 84, no. 1, pp. 285–315, 2024.
             <div class="pub-links">
-              <a href="https://doi.org/10.1137/23M1547597" target="_blank" class="pub-link">DOI</a>
-              <a href="https://doi.org/10.48550/arXiv.2301.06436" target="_blank" class="pub-link">arXiv</a>
+              <a href="https://doi.org/10.1137/23M1547597" target="_blank" rel="noopener noreferrer" class="pub-link">DOI</a>
+              <a href="https://doi.org/10.48550/arXiv.2301.06436" target="_blank" rel="noopener noreferrer" class="pub-link">arXiv</a>
             </div>
           </div>
 
@@ -700,8 +758,8 @@
             <div>
               <div class="item-title">Lecturer (Tenure-Track Assistant Professor)</div>
               <div class="item-subtitle">
-                <a href="https://smbu.edu.cn/info/1109/2513.htm" target="_blank" class="institute-name">MSU-BIT SMBU Joint Research Center of Applied Mathematics</a>, <a href="https://smbu.edu.cn" target="_blank" class="institute-name">Shenzhen MSU-BIT University</a>, China.
-                <p style="font-size: 0.85em; color: var(--text-muted); margin-top: 2px; font-style: italic;">(A joint institution founded by <span class="institute-name">Lomonosov Moscow State University</span>, Russia &amp; <span class="institute-name">Beijing Institute of Technology</span>, China)</p>
+                <a href="https://smbu.edu.cn/info/1109/2513.htm" target="_blank" rel="noopener noreferrer" class="institute-name">MSU-BIT-SMBU Joint Research Center of Applied Mathematics</a>, <a href="https://smbu.edu.cn" target="_blank" rel="noopener noreferrer" class="institute-name">Shenzhen MSU-BIT University</a>, China.
+                <p style="font-size: 0.85em; color: var(--text-muted); margin-top: 2px; font-style: italic;">(A joint institution founded by Lomonosov Moscow State University, Russia &amp; Beijing Institute of Technology, China)</p>
               </div>
             </div>
           </div>
@@ -710,7 +768,7 @@
             <div>
               <div class="item-title">Scientific Researcher</div>
               <div class="item-subtitle institute-name">Johann Radon Institute (RICAM), Austrian Academy of Sciences (ÖAW), Austria.</div>
-              <div class="item-desc">Project Member [FWF-P32660/36942]: Electromagnetism with Extreme Materials: Modeling, Analysis and Applications / Resolvent Analysis of Sub-wavelength Resonators.<br>Project Leader: <a href="http://people.ricam.oeaw.ac.at/m.sini/" target="_blank" class="mentor-link">Univ.-Doz. Dr. Mourad Sini</a></div>
+              <div class="item-desc">Project Member [FWF-P32660/36942]: Electromagnetism with Extreme Materials: Modeling, Analysis and Applications / Resolvent Analysis of Sub-wavelength Resonators.<br>Project Leader: <a href="http://people.ricam.oeaw.ac.at/m.sini/" target="_blank" rel="noopener noreferrer" class="mentor-link">Univ.-Doz. Dr. Mourad Sini</a></div>
             </div>
           </div>
           <div class="timeline-item">
@@ -718,7 +776,7 @@
             <div>
               <div class="item-title">Visiting Researcher</div>
               <div class="item-subtitle institute-name">Karlsruhe Institute of Technology (KIT), Germany.</div>
-              <div class="item-desc">Department of Mathematics &amp; Steinbuch Center for Computing (SCC).<br>Mentors: <a href="https://math.iitm.ac.in/faculty/slnt/" target="_blank" class="mentor-link">Prof. Dr. Sundar S</a> &amp; <a href="https://www.scc.kit.edu/personen/martin.frank.php" target="_blank" class="mentor-link">Prof. Dr. Martin Frank</a></div>
+              <div class="item-desc">Department of Mathematics &amp; Steinbuch Center for Computing (SCC).<br>Mentors: <a href="https://math.iitm.ac.in/faculty/slnt/" target="_blank" rel="noopener noreferrer" class="mentor-link">Prof. Dr. Sundar S</a> &amp; <a href="https://www.scc.kit.edu/personen/martin.frank.php" target="_blank" rel="noopener noreferrer" class="mentor-link">Prof. Dr. Martin Frank</a></div>
             </div>
           </div>
         </div>
@@ -732,7 +790,7 @@
             <div>
               <div class="item-title">Doctor of Philosophy (Ph.D.) in Industrial Mathematics</div>
               <div class="item-subtitle institute-name">Johannes Kepler University Linz, Austria</div>
-              <div class="item-desc">Thesis: <em>Mathematical Analysis of Therapy Modalities using Heat Generation or Acoustic Cavitation</em>.<br>Supervisors: <a href="http://people.ricam.oeaw.ac.at/m.sini/" target="_blank" class="mentor-link">Univ.-Doz. Dr. Mourad Sini</a> (Principle Supervisor) &amp; <a href="https://math.seu.edu.cn/whb_en/list.htm" target="_blank" class="mentor-link">Prof. Dr. Haibing Wang</a> (Admin. Co-Supervisor). Grade: 1 (Excellent).</div>
+              <div class="item-desc">Thesis: <em>Mathematical Analysis of Therapy Modalities using Heat Generation or Acoustic Cavitation</em>.<br>Supervisors: <a href="http://people.ricam.oeaw.ac.at/m.sini/" target="_blank" rel="noopener noreferrer" class="mentor-link">Univ.-Doz. Dr. Mourad Sini</a> (Principal Supervisor) &amp; <a href="https://math.seu.edu.cn/whb_en/list.htm" target="_blank" rel="noopener noreferrer" class="mentor-link">Prof. Dr. Haibing Wang</a> (Admin. Co-Supervisor). Grade: 1 (Excellent).</div>
             </div>
           </div>
           <div class="timeline-item">
@@ -740,7 +798,7 @@
             <div>
               <div class="item-title">M.Tech. in Industrial Mathematics &amp; Scientific Computing</div>
               <div class="item-subtitle institute-name">Indian Institute of Technology Madras, India &amp; KIT, Germany</div>
-              <div class="item-desc">Thesis: <em>Approximate-Newton Approach for the Intrusive Polynomial Moment Method</em>.<br>Supervisors: <a href="https://home.iitm.ac.in/slnt/" target="_blank" class="mentor-link">Prof. Dr. Sundar S</a> &amp; <a href="https://www.scc.kit.edu/personen/martin.frank.php" target="_blank" class="mentor-link">Prof. Dr. Martin Frank</a>. Grade: 8.91/10.</div>
+              <div class="item-desc">Thesis: <em>Approximate-Newton Approach for the Intrusive Polynomial Moment Method</em>.<br>Supervisors: <a href="https://home.iitm.ac.in/slnt/" target="_blank" rel="noopener noreferrer" class="mentor-link">Prof. Dr. Sundar S</a> &amp; <a href="https://www.scc.kit.edu/personen/martin.frank.php" target="_blank" rel="noopener noreferrer" class="mentor-link">Prof. Dr. Martin Frank</a>. Grade: 8.91/10.</div>
             </div>
           </div>
           <div class="timeline-item">
@@ -762,16 +820,9 @@
         </div>
       </section>
 
-      <section id="research" class="card">
-        <h2 class="section-title">Research Interests</h2>
-        <ul class="bullet-list">
-          <li><strong>Analysis of Partial Differential Equations; Effective Medium Theories (Homogenization); Mathematical Modeling; Optimal Control and Wave Propagation.</strong></li>
-        </ul>
-      </section>
-
       <section id="teaching" class="card">
         <h2 class="section-title">Teaching &amp; Service</h2>
-        
+
         <h3 style="font-family: var(--font-serif); margin-bottom: 12px; font-size: 1.15rem; color: var(--primary);">Course Instructorships</h3>
         <div class="timeline" style="margin-bottom: 24px;">
           <div class="timeline-item">
@@ -810,7 +861,10 @@
       </section>
 
       <footer>
-        <p>Last updated: <span id="last-updated"></span> &nbsp;•&nbsp; Built with HTML &amp; CSS &nbsp;•&nbsp; <a href="#top">Back to top</a></p>
+        <p>Last updated: <span id="last-updated"></span> &nbsp;•&nbsp; <a href="#top">Back to top</a></p>
+        <div class="footer-visitor">
+          <img src="https://s11.flagcounter.com/count2/8Nf9/bg_FFFFFF/txt_0F172A/border_E2E8F0/columns_2/maxflags_10/viewers_0/labels_1/pageviews_1/flags_0/percent_0/" alt="Country-wise Visitors Counter" border="0">
+        </div>
       </footer>
 
     </main>
