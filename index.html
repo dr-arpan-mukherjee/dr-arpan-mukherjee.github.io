@@ -12,8 +12,8 @@
 
   <style>
     :root {
-      /* Rich Olive Background Theme */
-      --bg-color: linear-gradient(135deg, #556338 0%, #3b4626 100%);
+      /* Light Olive / Sage Background Theme */
+      --bg-color: linear-gradient(135deg, #f4f6f0 0%, #e5eadc 100%);
       --card-bg: #ffffff;
       --text-main: #0f172a;
       --text-muted: #475569;
@@ -31,7 +31,7 @@
       --tab-blue-bg: #eff6ff;
       --tab-blue-border: #bfdbfe;
 
-      --border: #e2e8f0;
+      --border: #dde3d5;
 
       /* Sidebar */
       --sidebar-bg: #ffffff;
@@ -42,9 +42,9 @@
       --font-serif: 'Playfair Display', Georgia, serif;
       --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
 
-      /* Shadows & Radii */
-      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05);
-      --shadow-lg: 0 10px 30px -4px rgba(0, 0, 0, 0.25);
+      /* Soft Shadows for Light Background */
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.05);
+      --shadow-lg: 0 8px 24px -4px rgba(30, 41, 59, 0.08);
       --radius-lg: 14px;
       --radius-md: 8px;
 
@@ -550,12 +550,13 @@
     footer {
       text-align: center;
       padding: 16px 0 8px;
-      color: #e2e8d5;
+      color: #4b5544;
       font-size: 0.84rem;
     }
 
     footer a {
-      color: #f0f4e8;
+      color: var(--primary);
+      font-weight: 600;
     }
 
     footer a:hover {
@@ -657,8 +658,8 @@
 
       <div class="visitor-module">
         <div class="visitor-title">Country-wise Visitors</div>
-        <!-- To start from 0, generate a new counter at https://flagcounter.com and replace 8Nf9 with your new ID -->
-        <img src="https://s11.flagcounter.com/count2/8Nf9/bg_FFFFFF/txt_0F172A/border_E2E8F0/columns_2/maxflags_10/viewers_0/labels_1/pageviews_1/flags_0/percent_0/" alt="Country-wise Visitors Counter" border="0">
+        <!-- Replace YOUR_NEW_ID below with a fresh 4-character ID from https://flagcounter.com to start from 0 -->
+        <img src="https://s11.flagcounter.com/count2/YOUR_NEW_ID/bg_FFFFFF/txt_0F172A/border_DDE3D5/columns_2/maxflags_10/viewers_0/labels_1/pageviews_1/flags_0/percent_0/" alt="Country-wise Visitors Counter" border="0">
       </div>
     </aside>
 
