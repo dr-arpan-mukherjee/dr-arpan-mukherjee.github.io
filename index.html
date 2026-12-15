@@ -522,9 +522,10 @@
       top: 2px;
     }
 
+    /* --- FOOTER & VISITOR COUNTER --- */
     footer {
       text-align: center;
-      padding: 16px 0 8px;
+      padding: 12px 0 8px;
       color: #33412b;
       font-size: 0.84rem;
     }
@@ -536,6 +537,19 @@
 
     footer a:hover {
       text-decoration: underline;
+    }
+
+    .footer-visitor {
+      margin-top: 14px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .footer-visitor img {
+      max-width: 100%;
+      height: auto;
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
     }
 
     @media (max-width: 1024px) {
@@ -851,6 +865,11 @@
 
       <footer>
         <p>Last updated: <span id="last-updated"></span> &nbsp;•&nbsp; <a href="#top">Back to top</a></p>
+        <div class="footer-visitor">
+          <a href="https://s05.flagcounter.com/more/dL48" target="_blank" rel="noopener noreferrer">
+            <img src="https://s05.flagcounter.com/count2/dL48/bg_F7FFFB/txt_000000/border_CCCCCC/columns_3/maxflags_20/viewers_0/labels_1/pageviews_1/flags_0/percent_0/" alt="Flag Counter" border="0">
+          </a>
+        </div>
       </footer>
 
     </main>
